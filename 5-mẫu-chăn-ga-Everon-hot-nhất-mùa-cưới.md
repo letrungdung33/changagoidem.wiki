@@ -9,25 +9,25 @@ Theo như phong tục Á Đông, màu đỏ vốn dĩ là màu tượng trưng c
 
 Màu đỏ là màu không thể bỏ qua trong các bộ sản phẩm mới hàng năm của hãng. Bởi [các bộ chăn ga gối màu đỏ](https://demxinh.vn/the-san-pham/chan-ga-goi-dem-mau-do/?lipi=urn%3Ali%3Apage%3Ad_flagship3_pulse_read%3Buy4DG59UT6eaPvWlrjLuXg%3D%3D) luôn được khách hàng mọi tầng lớp lứa tuổi ưa thích vì màu đỏ đem lại cảm giác ấm áp, mạnh mẽ, rực rỡ giúp đem đến sức mạnh tinh thần lớn. Và bộ chăn ga ES1702 cũng là mẫu trong mẫu chăn mẫu chăn ga hot nhất của thương hiệu Everon trong mùa cưới mà bạn không nên bỏ qua
 
-  #    Bộ chăn ga gối Everon Solid ES1701
+#   Bộ chăn ga gối Everon Solid ES1701
 
 ![](https://media.licdn.com/mpr/mpr/AAMAAwDGAAgAAQAAAAAAAA29AAAAJDdmNjdlYTA2LTYxOTEtNGFjYS04NzBmLWEzYWNkNWVmYmE3MQ.jpg)
 
  Không phải là màu đỏ rực, nhưng màu hồng cũng là gam màu rất được ưa chuộng trong đám cưới. Đây là gam màu tượng trưng cho niềm hạnh phúc ngọt ngào, bền lâu của đôi lứa. Rất nhiều cô dâu trẻ yêu thích gam màu này vì nó mang lại sự lãng mạn nhưng vẫn pha chút đáng yêu, thể hiện một tình yêu màu hồng.
 
-    #  Bộ chăn ga Everon Solid ES1708  
+#      Bộ chăn ga Everon Solid ES1708  
 
 ![](https://media.licdn.com/mpr/mpr/AAMAAwDGAAgAAQAAAAAAAA2hAAAAJDEyNjk1ZDIwLWRjMDItNGE0NC1hODEwLWVhOGM5ODkzNWQ2Yw.jpg)
 
  Thiên về sắc tím thủy chung, bộ ES1708 còn được trang điểm thêm những họa tiết thêu hoa cách điệu, tinh tế tạo nên sang trọng hơn cho phòng cưới. Đây là dòng sản phẩm trong 5 mẫu chăn ga Everon hot nhất mùa cưới.
 
-    #  Bộ chăn ga Everon Solid ES1712
+#     Bộ chăn ga Everon Solid ES1712
 
 ![](https://media.licdn.com/mpr/mpr/AAMAAwDGAAgAAQAAAAAAAA9PAAAAJDZkYjQzZWRiLWRiOGUtNGMyNi04ZDg3LWFiOWYxZWRjZDAyMQ.jpg)
 
  Bộ chăn ga gối cưới ES1712 là sở hữu màu hồng tươi sáng, nhẹ nhàng lạ mắt chính thức ra mắt thị trường vào tháng 8 năm 2016 và là mẫu chăn ga được ưa chuộng cho phòng cưới của năm . Bộ Everon Solid ES 1712 sử dụng vải trơn màu hồng kết hợp với họa tiết thêu trắng nhũ sáng tạo nên một điểm nhấn khá độc đáo.
 
-    #  Bộ chăn ga Everon Solid EP1732
+#      Bộ chăn ga Everon Solid EP1732
 
 ![](https://media.licdn.com/mpr/mpr/AAMAAwDGAAgAAQAAAAAAAAn0AAAAJGE4Y2QxN2M2LTc2OGUtNDJlNC05ZmE1LTIwYzI5ZjU5ZGI2ZA.jpg)
 
