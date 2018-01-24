@@ -7,15 +7,15 @@ Các tiêu chí cần xét đến khi lựa chọn đệm bao gồm:
 ## Loại đệm lựa chọn cho gia đình mình
 Đệm Canada có 3 dòng sản phẩm chính là đệm bông ép ,đệm lò xo,đệm xơ dừa .Mỗi dòng sản phẩm đều có ưu điểm và đặc điểm riêng.
 
-### Đệm bông ép:Được làm từ những sợi xơ tổng hợp không chứa các thành phần độc hại,trải qua quá trình ép nhiệt Hàn Quốc ,đệm bông ép Canada có độ cứng và chắc chắn phù hợp .Khả năng thông thoáng vượt trội ,dễ dàng gấp lại để vệ sinh hay vận chuyển.Hiện nay đệm xinh đang cung cấp cho khách hàng 4 dòng đệm bông ép canada là:BE20,PE15,BE10,BE5.
+Đệm bông ép:Được làm từ những sợi xơ tổng hợp không chứa các thành phần độc hại,trải qua quá trình ép nhiệt Hàn Quốc ,đệm bông ép Canada có độ cứng và chắc chắn phù hợp .Khả năng thông thoáng vượt trội ,dễ dàng gấp lại để vệ sinh hay vận chuyển.Hiện nay đệm xinh đang cung cấp cho khách hàng 4 dòng đệm bông ép canada là:BE20,PE15,BE10,BE5.
 
 ![](https://cdn-images-1.medium.com/max/800/0*KrKE_m0ZYsbwYec8.jpg)
 
-### Đệm lò xo :Được thiết kế tạo độ đàn hồi bằng lò xo nên đệm không hề có hiện tượng sụt lún hay võng xuống thấp ở phần giữa đệm.Thời gian bảo hành dài lên đến 20 năm.Kết cấu lò xo độc lập giúp bạn khi di chuyển không làm ảnh hưởng đến người bên cạnh.Các sản phẩm đệm lò xo Canada của đệm xinh đang bán như[Remember](https://demcanada.com/san-pham/dem-lo-xo-canada-remember.html),[Mariotto](https://demcanada.com/san-pham/dem-lo-xo-canada-mariotto.html),[Godofredo](https://demcanada.com/san-pham/dem-lo-xo-canada-godofredo.html),[Toronto](https://demcanada.com/san-pham/dem-lo-xo-canada-toronto.html)…
+Đệm lò xo :Được thiết kế tạo độ đàn hồi bằng lò xo nên đệm không hề có hiện tượng sụt lún hay võng xuống thấp ở phần giữa đệm.Thời gian bảo hành dài lên đến 20 năm.Kết cấu lò xo độc lập giúp bạn khi di chuyển không làm ảnh hưởng đến người bên cạnh.Các sản phẩm đệm lò xo Canada của đệm xinh đang bán như[Remember](https://demcanada.com/san-pham/dem-lo-xo-canada-remember.html),[Mariotto](https://demcanada.com/san-pham/dem-lo-xo-canada-mariotto.html),[Godofredo](https://demcanada.com/san-pham/dem-lo-xo-canada-godofredo.html),[Toronto](https://demcanada.com/san-pham/dem-lo-xo-canada-toronto.html)…
 
 ![](https://cdn-images-1.medium.com/max/800/0*2RQJYtDiOUsPqiDb.jpg)
 
-### Đệm xơ dừa:Được sản xuất bằng nguyên liệu xơ dừa và cao su ,bằng công nghệ hiện đại từ việc tạo xoăn ,dệt thảm,ép thủy lực ,sấy ở nhiệt độ cao.Điều đó đã tạo tính năng ưu việt cho đệm xơ dừa như không gây dị ứng,thông thoáng,đệm cứng nhưng lại có độ đàn hồi như cao su.Bảo hành 10 năm.
+Đệm xơ dừa:Được sản xuất bằng nguyên liệu xơ dừa và cao su ,bằng công nghệ hiện đại từ việc tạo xoăn ,dệt thảm,ép thủy lực ,sấy ở nhiệt độ cao.Điều đó đã tạo tính năng ưu việt cho đệm xơ dừa như không gây dị ứng,thông thoáng,đệm cứng nhưng lại có độ đàn hồi như cao su.Bảo hành 10 năm.
 
 ![](https://cdn-images-1.medium.com/max/800/0*iwOCsMenpdyMi7eg.jpg)
 
