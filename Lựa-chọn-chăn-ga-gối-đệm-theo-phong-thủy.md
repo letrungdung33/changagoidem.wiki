@@ -51,6 +51,7 @@ Add 10: Tòa A2 Vinaconex 7 ( Cạnh Ruby2 – Goldmark City) 136 Hồ Tùng M�
 Add 11: Tầng 1, Tòa VP2 – khu bán đảo Linh Đàm, Hoàng Mai, Hà Nội – 0243 207 1222
 
 ADD 12 : Khu phố 6 – Trạm Trôi , Hoài Đức Hà Nội – 0243 207 7111
+Nguồn:[https://medium.com/@letrungdung33/lua-chon-chan-ga-goi-dem-theo-phong-thuy-de9cd640e956](https://medium.com/@letrungdung33/lua-chon-chan-ga-goi-dem-theo-phong-thuy-de9cd640e956)
 
 
  
